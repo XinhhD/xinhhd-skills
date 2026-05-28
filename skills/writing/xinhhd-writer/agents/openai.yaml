@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xinhhd Writer"
+  short_description: "Write readable deep technical long-form articles."
+  default_prompt: "Write a deep technical long-form article in xinhhd style using the provided topic, notes, code, screenshots, references, and engineering context."

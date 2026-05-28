@@ -1,0 +1,8 @@
+{
+  "name": "xinhhd-skills",
+  "skills": [
+    "./skills/writing/xinhhd-writer",
+    "./skills/writing/xinhhd-article-reframer",
+    "./skills/writing/xinhhd-illustrator"
+  ]
+}
